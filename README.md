@@ -14,7 +14,7 @@
 - <https://wiki.pokemonwiki.com/wiki/ロトム>
 - <https://w.atwiki.jp/yakuwarironri66/?pageid=303>（リンクを表示するページ）
 - <https://w.atwiki.jp/yakuwarironri66/?cmd=wikisearch&keyword=ウォッシュロトム>（リンクのURL）
-- <obsidian://new?file=ポケモン/ウォッシュロトム>
+- <obsidian://open?file=ポケモン/ウォッシュロトム>
 
 ## 備考
 
