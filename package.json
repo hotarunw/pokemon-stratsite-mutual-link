@@ -1,0 +1,35 @@
+{
+  "name": "pokemon-stratsite-mutual-link",
+  "author": "hotarunw",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ポケモン攻略サイトに勝手に相互リンクを貼る",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@motemen/pokemon-data": "^9.5.0",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "eslint": "^10.2.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.5.0",
+    "prettier": "3.8.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.58.2",
+    "vite": "^7.3.2",
+    "vite-plugin-monkey": "^7.1.9",
+    "vitest": "^4.1.5",
+    "vue-tsc": "^3.2.7"
+  },
+  "dependencies": {
+    "@mdi/js": "^7.4.47",
+    "mdi-vue": "^3.0.13",
+    "vue": "^3.5.33"
+  }
+}
