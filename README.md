@@ -1,8 +1,7 @@
 # pokemon-stratsite-mutual-link
 
 [![Static Badge](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/hotarunw/pokemon-stratsite-mutual-link)
-[![Static Badge](https://img.shields.io/badge/GreasyFork-install-orange?logo=greasyfork)](https://greasyfork.org/ja/scripts/574342-pokemon-stratsite-mutual-link)
-TODO: リンク更新。
+[![Static Badge](https://img.shields.io/badge/GreasyFork-install-orange?logo=greasyfork)](https://greasyfork.org/ja/scripts/576549-pokemon-stratsite-mutual-link)
 
 ポケモン攻略サイトに勝手に相互リンクを貼る。
 

@@ -2,7 +2,7 @@
   "name": "pokemon-stratsite-mutual-link",
   "author": "hotarunw",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ポケモン攻略サイトに勝手に相互リンクを貼る",
   "type": "module",
   "license": "MIT",

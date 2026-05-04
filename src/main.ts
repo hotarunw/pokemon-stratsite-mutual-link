@@ -1,4 +1,4 @@
-import * as mdijs from "@mdi/js";
+import { mdiOpenInNew } from "@mdi/js";
 import mdiVue from "mdi-vue/v3";
 import { createApp } from "vue";
 import App from "./App.vue";
@@ -85,7 +85,9 @@ import { detectSite } from "./detectSite";
 
   createApp(App)
     .use(mdiVue, {
-      icons: mdijs,
+      icons: {
+        mdiOpenInNew,
+      },
     })
     .mount(
       (() => {
