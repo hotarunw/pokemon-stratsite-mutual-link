@@ -16,8 +16,8 @@ export default defineConfig({
         author: packageJson.author,
         description: packageJson.description,
         match: [
-          "https://yakkun.com/ch/zukan/*",
-          "https://yakkun.com/ch/theory/p*",
+          "https://yakkun.com/*/zukan/*",
+          "https://yakkun.com/*/theory/p*",
           "https://*.pokedb.tokyo/pokemon/show/*",
           "https://*.pokewiki.net/*",
           "https://wiki.pokemonwiki.com/wiki/*",

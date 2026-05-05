@@ -20,3 +20,4 @@
 
 [全ポケモンの名寄せデータ POKEMON\_ALL\.json を作った \- 詩と創作・思索のひろば](https://motemen.hatenablog.com/entry/2024/05/pokemon-all)のデータを使った。
 役割論理WikiはポケモンとURLの紐づけが大変なので、種族名検索結果のリンクを表示する。[個別育成論 \- 役割論理専用wiki　 \- atwiki（アットウィキ）](https://w.atwiki.jp/yakuwarironri66/?pageid=25)をパースすればできる。
+TODO: つねにチャンピオンズのページに飛ばすが、今のページとリンク先の世代を同じにする。

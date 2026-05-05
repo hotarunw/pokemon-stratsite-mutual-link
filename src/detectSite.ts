@@ -12,10 +12,10 @@ export type Site =
 
 export const detectSite = (url: URL | Location): Site => {
   // ポケ徹
-  if (url.host === "yakkun.com" && url.pathname.startsWith("/ch/zukan/n")) {
+  if (url.host === "yakkun.com" && url.pathname.includes("/zukan/n")) {
     return "yakkunZukan";
   }
-  if (url.host === "yakkun.com" && url.pathname.startsWith("/ch/theory/p")) {
+  if (url.host === "yakkun.com" && url.pathname.includes("/theory/p")) {
     return "yakkunTheory";
   }
 
